@@ -1,0 +1,21 @@
+case_id,concept,category,assessment,rationale
+E056,Psychomotor Vigilance Task total lapses,Mental Health and Cognitive Outcomes,PerfO,The task measures sustained attention. Code cognition with mental health and record task performance separately.
+E057,Ora Calibra Ocular Hyperemia Scale score,"Signs, Symptoms and Pain",ClinRO,The investigator grades a single ocular sign. The scale does not combine multiple aspects of disease activity.
+E062,Definitive vertigo days,"Signs, Symptoms and Pain",PRO,The registry expands DVD as definitive vertigo days. PRO is inferred from diary use. Adjudication source: https://clinicaltrials.gov/study/NCT02717442?tab=results
+E148,Skeletal-related events per patient,Other Clinical Endpoints,Not applicable,The last sentence specifies average events per patient. The analysis also incorporates time between events.
+E195,Carotid endarterectomy or angioplasty,Hospitalization/Healthcare Use,Not applicable,The title names two procedures. Censoring suggests follow-up but the excerpt supplies no explicit elapsed-time endpoint.
+E201,Suicide attempts,Mental Health and Cognitive Outcomes,Unclear,Veterans reported behaviors that were then coded as attempts. The excerpt does not identify who made the classification.
+E225,Comprehensive Trail Making Test score,Mental Health and Cognitive Outcomes,PerfO,The dot-to-dot exercises test attention and executive function. Apply the E056 cognitive rule.
+E234,Ocular Surface Disease Index score,Quality of Life/PRO,Unclear,The total index captures both ocular symptoms and vision-related functioning. The excerpt never identifies the respondent.
+E253,NIH Toolbox Cognitive Battery inhibitory control score,Mental Health and Cognitive Outcomes,PerfO,The named cognitive battery measures inhibitory control using a performance task.
+E267,Visual memory decline,Mental Health and Cognitive Outcomes,Unclear,The record defines decline in a specific cognitive domain. A Z score alone does not identify a task or reporter.
+E290,Antibody-mediated rejection,Disease occurrence or new diagnosis,Unclear,Banff criteria define rejection. The text combines pathology and antibody evidence without specifying who adjudicated rejection.
+E296,DAS28-CRP and DAS28-ESR scores,Disease Activity Scores,Not applicable,The two calculated disease activity indices combine joint counts and laboratory results. No single reporter captures the composite.
+E324,Bayley Scales of Infant and Toddler Development third edition motor composite score,Functional Status,PerfO,The motor composite reflects performance on developmental items. The excerpt gives few details on how examiners scored performance.
+E340,Gestational Diabetes Mellitus,Disease occurrence or new diagnosis,ClinRO,The description explicitly requires a clinical diagnosis of class A1 or A2. ClinRO assumes the diagnostic judgment is the assessment.
+E381,Geffner Scale score,Functional Status,Unclear,The excerpt describes bladder function without naming individual symptoms or the assessor.
+E405,Distant metastasis,Disease Control,Not applicable,New distant lesions represent progression of existing cancer. The title reports a percentage while the description uses cumulative incidence.
+E418,N-back working memory task reaction time,Mental Health and Cognitive Outcomes,PerfO,Reaction time is specific to an N-back working memory task. Use the same cognitive rule as E056.
+E453,Healthcare utilization and organ support,Hospitalization/Healthcare Use,Not applicable,"The record combines intensive care, hospital and other facility use, hemodialysis, organ failure-free days and ventilation-free days. Preserve all six measures in the source description."
+E455,Rescue medication use,Hospitalization/Healthcare Use,Unclear,"Puffs quantify medication consumption. The device is used at home, but manual reporting versus automatic capture is unclear."
+E466,Diagnostic ultrasound exams,Other Clinical Endpoints,Not applicable,The title counts examinations but the description counts images collected for research. Code collection under Other Clinical Endpoints. No imaging-derived finding is reported.
