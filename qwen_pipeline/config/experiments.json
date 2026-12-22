@@ -1,7 +1,7 @@
 {
   "status": "design matrix only; no experiments were run by this implementation",
   "metric": "exact_match_accuracy",
-  "heldout_split": "author_verified_fixed_50_item_outcome_split",
+  "heldout_split": null,
   "model_comparison": [
     {"label": "Qwen2.5-7B", "model_id": "Qwen/Qwen2.5-7B-Instruct"},
     {"label": "Qwen2.5-14B", "model_id": "Qwen/Qwen2.5-14B-Instruct"},
@@ -20,7 +20,7 @@
   ],
   "reported_conclusions_only": {
     "selected_model_label": "Qwen2.5-32B",
-    "plateau_description": "less than 0.04 absolute improvement from 150 to 200 examples",
+    "plateau_description": null,
     "cell_level_scores_available": false
   }
 }

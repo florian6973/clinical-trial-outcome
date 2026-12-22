@@ -9,8 +9,6 @@
   "allow_proposed_new_group": true,
   "proposed_new_group_label": "PROPOSED_NEW_GROUP",
   "proposal_requires_adjudication": true,
-  "training_examples_reported": 200,
-  "heldout_examples_reported": 50,
   "split_artifact_required": true,
   "parser": {
     "required_prefix": "GROUP:",

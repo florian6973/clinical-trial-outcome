@@ -1,0 +1,7 @@
+field,reviewer,matches,n,lower95_pct,upper95_pct
+concept,FP,20,100,13.3,28.9
+concept,PP,20,100,13.3,28.9
+category,FP,61,100,51.2,70.0
+category,PP,61,100,51.2,70.0
+assessment,FP,22,100,15.0,31.1
+assessment,PP,25,100,17.5,34.3

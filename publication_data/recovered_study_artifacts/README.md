@@ -14,16 +14,11 @@ document in this repository.
 | `group-ann-fp.csv` | 100 | First annotator's term-to-concept grouping labels, including the complete retrieval prompt and explanation |
 | `group-ann-jb.csv` | 100 | Second annotator's labels for the same term-to-concept grouping examples |
 
-The 250-title structuring task and 100-row Qwen grouping task are separate. Do
-not combine their train/test counts. The public code splits the structuring set
-80/20 with seed 0 and the grouping set 90/10 with seed 42. The manuscript
-reports a separate 200-development/50-held-out design.
+The [title structuring code](../../legacy/original_2024/Outcome%20Structuring/ner/llm/annotations.py) specifies an 80/20 split with seed 0. The [grouping code](../../legacy/original_2024/Term%20to%20Concept%20Normalization/2_prepare_finetuning_data.py) specifies a 90/10 split with seed 42 on a separate input file. The two 100-row files cover the same 100 prompts. Neither file establishes the membership of a separate selector test.
 
 ## Figure artifacts
 
-The nine images under `figures/` show outcome complexity, model comparisons,
-outcome use, condition frequency, and time trends. The supplementary appendix
-provides their captions and interpretation.
+The nine historical images under `figures/` are preserved for provenance. For the revised registry evaluation use the [audit results](../../qwen_pipeline/revision/registry_agreement.csv).
 
 ## Integrity
 

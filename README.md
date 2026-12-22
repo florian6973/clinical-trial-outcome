@@ -1,16 +1,12 @@
 # Clinical outcome measure characterization and trends
 
-This repository supports the manuscript **A Large-Scale Characterization and
-Trend Analysis of Clinical Outcome Measures in ClinicalTrials.gov
-(2000-2025)**.
+This repository supports **Normalizing ClinicalTrials.gov Outcome Measures for Analysis Across Diseases and Trial Phases**.
 
-The pipeline uses task-specific Qwen2.5 LoRA models to normalize AACT outcome
-titles and condition names. It maps conditions to SNOMED CT concepts and study
-disease areas, and outcomes to approved groups and analysis categories.
+The study used Qwen2.5-32B-Instruct to select or propose outcome concepts. The revised evaluation compares released assignments with original reviewer ratings on 150 outcomes from 150 trials. See the [audit methods and results](qwen_pipeline/revision/paired_review.md) and [reproducibility notes](docs/REPRODUCIBILITY_STATUS.md).
 
 ## Start here
 
-- [`qwen_pipeline/`](qwen_pipeline/) contains the paper-aligned normalization
+- [`qwen_pipeline/`](qwen_pipeline/) contains the reconstructed normalization
   pipeline and evaluation code.
 - [`publication_data/`](publication_data/) contains the public study data,
   annotations, and descriptive analyses.
@@ -20,7 +16,7 @@ disease areas, and outcomes to approved groups and analysis categories.
   [Clinical Trial Outcome Atlas](https://github.com/jamesbbaker/ClinicalTrialOutcomeTrends)
   repository.
 
-## Workflow
+## Implementation workflow
 
 1. Structure each free-text outcome title into its main object and modifiers.
 2. Retrieve approved outcome groups or SNOMED CT concepts with NV-Embed-v2 and

@@ -1,6 +1,6 @@
 # Qwen normalization pipeline
 
-This directory contains the JAMIA manuscript's normalization pipeline:
+This directory contains a reconstruction of the two normalization tasks:
 
 1. map outcome objects to normalized outcome groups; and
 2. map condition names to SNOMED CT disorder concepts and study disease areas.
@@ -13,11 +13,11 @@ normalized outcomes to one of 21 categories.
 
 See [`../legacy/README.md`](../legacy/README.md) for the earlier implementation.
 
-## Study configuration
+## Study evidence
 
-`config/experiments.json` records the manuscript's 200-example outcome adapter,
-50-example held-out set, and model-size and learning-curve comparisons. Small
-fixtures test schemas, prompts, and commands.
+The final outcome selector was Qwen2.5-32B-Instruct. The archived training code specifies LoRA. Exact training membership and the deployed adapter cannot be recovered from this configuration. The planned experiment grid is an example for future runs. It contains no verified test split or measured learning curve.
+
+See [paired review](revision/paired_review.md) for the registry audit and [implementation limits](../docs/REPRODUCIBILITY_STATUS.md) for details.
 
 ## Directory map
 

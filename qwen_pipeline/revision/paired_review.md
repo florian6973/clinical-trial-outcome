@@ -1,4 +1,18 @@
-# Paired outcome review
+# Registry audit
+
+The 100 historical grouping prompts assessed candidate coverage and reviewer agreement. The team calibrated its guide on 50 additional examples. Neither set contributes to the 150-case registry estimates. Three reviewers each rated 100 outcomes, with 50 shared by each pair. This yields 300 assignments on 150 distinct trials. Final clinical review of the 100 historical, 50 calibration and 150 audit examples was separate from scoring.
+
+The analysis uses original FP and PP ratings. JB ratings coincided with an earlier assisted draft and were excluded as a reference. Workbooks concealed archived predictions. Shared terminology and overlap between the two samples limit interpretation. The 21-category archive lacked the diagnosis option added to the review guide.
+
+[Figure 2 data](registry_agreement.csv) show agreement with each reviewer separately. Within each set of 100, the archive matched 20 concept strings and 61 categories. Assessment type matched 22 FP and 25 PP ratings. Text comparison ignores case and extra whitespace. The intervals are descriptive 95% Wilson intervals. Neither exact wording nor shared category establishes clinical equivalence.
+
+## Reproduce Figure 2
+
+Use the case export below and the local assignment key. The key is a JSON list with id, nct_id, outcome_normalized, outcome_category and outcome_coa_type. Keep these inputs private. Only aggregate results are distributed.
+
+    python qwen_pipeline/revision/registry_agreement.py local_data/paired/cases.csv local_data/private_key.json
+
+## Prepare the paired export
 
 Run the following command with Python 3.10+ and openpyxl installed. Supply the coordinator workbook with original ratings. Keep case files local.
 
@@ -20,7 +34,7 @@ Freeze the original ratings. Retain all 150 assigned records, excluding the 50 c
 
 ## Agreed coding rules
 
-The first 20 decisions in [adjudication_decisions.csv](adjudication_decisions.csv) reflect discussion of proposed labels. They are separate from intake ratings. The case IDs are local study identifiers. The other 81 differences remain proposals. Do not use this selected subset to estimate accuracy.
+The first 20 decisions in [adjudication_decisions.csv](adjudication_decisions.csv) reflect discussion of proposed labels. They are separate from intake ratings. The case IDs are local study identifiers. The file is a selected subset. The paired workbook documents decisions on 36 discrepancies and revisits three initial matches. The physician reviewer subsequently endorsed the final mappings across all three collections. We retained original ratings for the audit.
 
 **Concept wording** — Use the shortest name that preserves the measure. Retain instrument, version and named domains when clinically distinct. Omit routine visits, thresholds and redundant abbreviations. Keep Cmax and AUC in parentheses. (E324, E234)
 
