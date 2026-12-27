@@ -1,0 +1,6 @@
+bound_pp,stable_area_leaders,stable_phase_directions,minimum_safety_leaders,maximum_possible_safety_leaders
+1,19,18,11,14
+2,18,15,10,14
+5,11,7,7,18
+10,6,3,3,20
+20,1,1,1,23

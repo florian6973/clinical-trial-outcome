@@ -1,0 +1,504 @@
+area,category,pair n,pairs,trial n,trials
+Blood disease,Adverse Events/Safety,2141,11912,1008,1661
+Blood disease,Biomarkers/Lab Values,2936,11912,817,1661
+Blood disease,Disease Activity Scores,102,11912,79,1661
+Blood disease,Disease Control,217,11912,176,1661
+Blood disease,Dose-Finding,108,11912,86,1661
+Blood disease,Functional Status,278,11912,113,1661
+Blood disease,Hospitalization/Healthcare Use,261,11912,129,1661
+Blood disease,Imaging Outcomes,134,11912,71,1661
+Blood disease,Immunogenicity,116,11912,88,1661
+Blood disease,Mental Health Outcomes,198,11912,82,1661
+Blood disease,Microbiological/Virological,26,11912,20,1661
+Blood disease,Mortality,328,11912,247,1661
+Blood disease,Other Clinical Endpoints,79,11912,54,1661
+Blood disease,Pharmacokinetics,973,11912,225,1661
+Blood disease,Quality of Life/PRO,779,11912,251,1661
+Blood disease,Remission/Cure,78,11912,64,1661
+Blood disease,Response Rates,1143,11912,589,1661
+Blood disease,Survival/Time-to-Event,1149,11912,544,1661
+Blood disease,Symptoms/Pain,323,11912,180,1661
+Blood disease,Treatment Adherence,179,11912,118,1661
+Blood disease,Vital Signs/Physical Measures,364,11912,142,1661
+Cardiovascular disease,Adverse Events/Safety,6404,35581,2444,5606
+Cardiovascular disease,Biomarkers/Lab Values,8032,35581,1992,5606
+Cardiovascular disease,Disease Activity Scores,267,35581,215,5606
+Cardiovascular disease,Disease Control,919,35581,645,5606
+Cardiovascular disease,Dose-Finding,51,35581,41,5606
+Cardiovascular disease,Functional Status,1849,35581,937,5606
+Cardiovascular disease,Hospitalization/Healthcare Use,1519,35581,779,5606
+Cardiovascular disease,Imaging Outcomes,2947,35581,1151,5606
+Cardiovascular disease,Immunogenicity,65,35581,52,5606
+Cardiovascular disease,Mental Health Outcomes,669,35581,294,5606
+Cardiovascular disease,Microbiological/Virological,35,35581,27,5606
+Cardiovascular disease,Mortality,1617,35581,837,5606
+Cardiovascular disease,Other Clinical Endpoints,549,35581,383,5606
+Cardiovascular disease,Pharmacokinetics,922,35581,273,5606
+Cardiovascular disease,Quality of Life/PRO,2441,35581,1077,5606
+Cardiovascular disease,Remission/Cure,22,35581,21,5606
+Cardiovascular disease,Response Rates,640,35581,465,5606
+Cardiovascular disease,Survival/Time-to-Event,990,35581,514,5606
+Cardiovascular disease,Symptoms/Pain,675,35581,409,5606
+Cardiovascular disease,Treatment Adherence,902,35581,512,5606
+Cardiovascular disease,Vital Signs/Physical Measures,4066,35581,1553,5606
+Clinical finding,Adverse Events/Safety,1739,11704,887,2162
+Clinical finding,Biomarkers/Lab Values,829,11704,294,2162
+Clinical finding,Disease Activity Scores,94,11704,64,2162
+Clinical finding,Disease Control,89,11704,59,2162
+Clinical finding,Dose-Finding,37,11704,28,2162
+Clinical finding,Functional Status,522,11704,285,2162
+Clinical finding,Hospitalization/Healthcare Use,501,11704,292,2162
+Clinical finding,Imaging Outcomes,121,11704,79,2162
+Clinical finding,Immunogenicity,280,11704,90,2162
+Clinical finding,Mental Health Outcomes,698,11704,287,2162
+Clinical finding,Microbiological/Virological,54,11704,40,2162
+Clinical finding,Mortality,31,11704,21,2162
+Clinical finding,Other Clinical Endpoints,93,11704,70,2162
+Clinical finding,Pharmacokinetics,377,11704,127,2162
+Clinical finding,Quality of Life/PRO,1466,11704,711,2162
+Clinical finding,Remission/Cure,10,11704,9,2162
+Clinical finding,Response Rates,172,11704,127,2162
+Clinical finding,Survival/Time-to-Event,203,11704,152,2162
+Clinical finding,Symptoms/Pain,3482,11704,1407,2162
+Clinical finding,Treatment Adherence,301,11704,187,2162
+Clinical finding,Vital Signs/Physical Measures,605,11704,280,2162
+Congenital disease,Adverse Events/Safety,246,2191,162,309
+Congenital disease,Biomarkers/Lab Values,776,2191,217,309
+Congenital disease,Disease Activity Scores,20,2191,13,309
+Congenital disease,Disease Control,24,2191,21,309
+Congenital disease,Dose-Finding,4,2191,4,309
+Congenital disease,Functional Status,172,2191,66,309
+Congenital disease,Hospitalization/Healthcare Use,26,2191,11,309
+Congenital disease,Imaging Outcomes,159,2191,73,309
+Congenital disease,Immunogenicity,59,2191,34,309
+Congenital disease,Mental Health Outcomes,38,2191,17,309
+Congenital disease,Microbiological/Virological,2,2191,2,309
+Congenital disease,Mortality,18,2191,13,309
+Congenital disease,Other Clinical Endpoints,4,2191,4,309
+Congenital disease,Pharmacokinetics,242,2191,57,309
+Congenital disease,Quality of Life/PRO,111,2191,53,309
+Congenital disease,Remission/Cure,1,2191,1,309
+Congenital disease,Response Rates,47,2191,37,309
+Congenital disease,Survival/Time-to-Event,59,2191,33,309
+Congenital disease,Symptoms/Pain,58,2191,27,309
+Congenital disease,Treatment Adherence,8,2191,7,309
+Congenital disease,Vital Signs/Physical Measures,117,2191,51,309
+Disorder of body system,Adverse Events/Safety,101,1334,58,225
+Disorder of body system,Biomarkers/Lab Values,228,1334,78,225
+Disorder of body system,Disease Activity Scores,23,1334,11,225
+Disorder of body system,Disease Control,13,1334,10,225
+Disorder of body system,Dose-Finding,2,1334,2,225
+Disorder of body system,Functional Status,143,1334,57,225
+Disorder of body system,Hospitalization/Healthcare Use,58,1334,26,225
+Disorder of body system,Imaging Outcomes,46,1334,31,225
+Disorder of body system,Immunogenicity,1,1334,1,225
+Disorder of body system,Mental Health Outcomes,129,1334,48,225
+Disorder of body system,Microbiological/Virological,5,1334,2,225
+Disorder of body system,Mortality,21,1334,16,225
+Disorder of body system,Other Clinical Endpoints,15,1334,9,225
+Disorder of body system,Pharmacokinetics,22,1334,12,225
+Disorder of body system,Quality of Life/PRO,185,1334,59,225
+Disorder of body system,Remission/Cure,3,1334,3,225
+Disorder of body system,Response Rates,23,1334,16,225
+Disorder of body system,Survival/Time-to-Event,24,1334,13,225
+Disorder of body system,Symptoms/Pain,77,1334,36,225
+Disorder of body system,Treatment Adherence,46,1334,26,225
+Disorder of body system,Vital Signs/Physical Measures,169,1334,77,225
+Disorder of digestive system,Adverse Events/Safety,2971,23549,1549,3792
+Disorder of digestive system,Biomarkers/Lab Values,4209,23549,1148,3792
+Disorder of digestive system,Disease Activity Scores,1295,23549,614,3792
+Disorder of digestive system,Disease Control,592,23549,411,3792
+Disorder of digestive system,Dose-Finding,40,23549,34,3792
+Disorder of digestive system,Functional Status,757,23549,378,3792
+Disorder of digestive system,Hospitalization/Healthcare Use,773,23549,398,3792
+Disorder of digestive system,Imaging Outcomes,631,23549,359,3792
+Disorder of digestive system,Immunogenicity,495,23549,205,3792
+Disorder of digestive system,Mental Health Outcomes,420,23549,189,3792
+Disorder of digestive system,Microbiological/Virological,196,23549,133,3792
+Disorder of digestive system,Mortality,218,23549,136,3792
+Disorder of digestive system,Other Clinical Endpoints,208,23549,144,3792
+Disorder of digestive system,Pharmacokinetics,1780,23549,401,3792
+Disorder of digestive system,Quality of Life/PRO,2078,23549,947,3792
+Disorder of digestive system,Remission/Cure,939,23549,425,3792
+Disorder of digestive system,Response Rates,1392,23549,799,3792
+Disorder of digestive system,Survival/Time-to-Event,420,23549,279,3792
+Disorder of digestive system,Symptoms/Pain,2742,23549,1066,3792
+Disorder of digestive system,Treatment Adherence,435,23549,271,3792
+Disorder of digestive system,Vital Signs/Physical Measures,958,23549,441,3792
+Disorder of ear,Adverse Events/Safety,334,2741,191,592
+Disorder of ear,Biomarkers/Lab Values,127,2741,60,592
+Disorder of ear,Disease Activity Scores,18,2741,15,592
+Disorder of ear,Disease Control,50,2741,30,592
+Disorder of ear,Dose-Finding,2,2741,2,592
+Disorder of ear,Functional Status,520,2741,247,592
+Disorder of ear,Hospitalization/Healthcare Use,69,2741,32,592
+Disorder of ear,Imaging Outcomes,36,2741,21,592
+Disorder of ear,Immunogenicity,237,2741,21,592
+Disorder of ear,Mental Health Outcomes,105,2741,51,592
+Disorder of ear,Microbiological/Virological,45,2741,20,592
+Disorder of ear,Mortality,6,2741,5,592
+Disorder of ear,Other Clinical Endpoints,56,2741,36,592
+Disorder of ear,Pharmacokinetics,54,2741,17,592
+Disorder of ear,Quality of Life/PRO,580,2741,245,592
+Disorder of ear,Remission/Cure,15,2741,14,592
+Disorder of ear,Response Rates,51,2741,43,592
+Disorder of ear,Survival/Time-to-Event,23,2741,19,592
+Disorder of ear,Symptoms/Pain,274,2741,151,592
+Disorder of ear,Treatment Adherence,50,2741,39,592
+Disorder of ear,Vital Signs/Physical Measures,89,2741,51,592
+Disorder of endocrine system,Adverse Events/Safety,4441,44478,2130,6331
+Disorder of endocrine system,Biomarkers/Lab Values,17107,44478,4066,6331
+Disorder of endocrine system,Disease Activity Scores,343,44478,203,6331
+Disorder of endocrine system,Disease Control,461,44478,365,6331
+Disorder of endocrine system,Dose-Finding,163,44478,147,6331
+Disorder of endocrine system,Functional Status,1407,44478,704,6331
+Disorder of endocrine system,Hospitalization/Healthcare Use,780,44478,381,6331
+Disorder of endocrine system,Imaging Outcomes,1115,44478,583,6331
+Disorder of endocrine system,Immunogenicity,275,44478,194,6331
+Disorder of endocrine system,Mental Health Outcomes,1248,44478,569,6331
+Disorder of endocrine system,Microbiological/Virological,68,44478,42,6331
+Disorder of endocrine system,Mortality,340,44478,177,6331
+Disorder of endocrine system,Other Clinical Endpoints,463,44478,327,6331
+Disorder of endocrine system,Pharmacokinetics,2336,44478,664,6331
+Disorder of endocrine system,Quality of Life/PRO,3923,44478,1481,6331
+Disorder of endocrine system,Remission/Cure,47,44478,39,6331
+Disorder of endocrine system,Response Rates,1342,44478,836,6331
+Disorder of endocrine system,Survival/Time-to-Event,530,44478,310,6331
+Disorder of endocrine system,Symptoms/Pain,1736,44478,770,6331
+Disorder of endocrine system,Treatment Adherence,1207,44478,700,6331
+Disorder of endocrine system,Vital Signs/Physical Measures,5146,44478,2210,6331
+Disorder of eye,Adverse Events/Safety,1670,15481,941,3203
+Disorder of eye,Biomarkers/Lab Values,954,15481,435,3203
+Disorder of eye,Disease Activity Scores,717,15481,452,3203
+Disorder of eye,Disease Control,512,15481,351,3203
+Disorder of eye,Dose-Finding,11,15481,10,3203
+Disorder of eye,Functional Status,2691,15481,1257,3203
+Disorder of eye,Hospitalization/Healthcare Use,147,15481,93,3203
+Disorder of eye,Imaging Outcomes,1924,15481,860,3203
+Disorder of eye,Immunogenicity,80,15481,64,3203
+Disorder of eye,Mental Health Outcomes,103,15481,64,3203
+Disorder of eye,Microbiological/Virological,64,15481,48,3203
+Disorder of eye,Mortality,48,15481,34,3203
+Disorder of eye,Other Clinical Endpoints,161,15481,138,3203
+Disorder of eye,Pharmacokinetics,266,15481,123,3203
+Disorder of eye,Quality of Life/PRO,2277,15481,976,3203
+Disorder of eye,Remission/Cure,32,15481,25,3203
+Disorder of eye,Response Rates,523,15481,338,3203
+Disorder of eye,Survival/Time-to-Event,196,15481,134,3203
+Disorder of eye,Symptoms/Pain,1682,15481,738,3203
+Disorder of eye,Treatment Adherence,334,15481,237,3203
+Disorder of eye,Vital Signs/Physical Measures,1089,15481,654,3203
+Disorder of haemostatic system,Adverse Events/Safety,2556,8338,772,1035
+Disorder of haemostatic system,Biomarkers/Lab Values,1075,8338,327,1035
+Disorder of haemostatic system,Disease Activity Scores,98,8338,69,1035
+Disorder of haemostatic system,Disease Control,185,8338,131,1035
+Disorder of haemostatic system,Dose-Finding,24,8338,21,1035
+Disorder of haemostatic system,Functional Status,203,8338,95,1035
+Disorder of haemostatic system,Hospitalization/Healthcare Use,269,8338,119,1035
+Disorder of haemostatic system,Imaging Outcomes,201,8338,97,1035
+Disorder of haemostatic system,Immunogenicity,882,8338,259,1035
+Disorder of haemostatic system,Mental Health Outcomes,63,8338,20,1035
+Disorder of haemostatic system,Microbiological/Virological,56,8338,36,1035
+Disorder of haemostatic system,Mortality,213,8338,114,1035
+Disorder of haemostatic system,Other Clinical Endpoints,114,8338,84,1035
+Disorder of haemostatic system,Pharmacokinetics,896,8338,197,1035
+Disorder of haemostatic system,Quality of Life/PRO,500,8338,196,1035
+Disorder of haemostatic system,Remission/Cure,37,8338,25,1035
+Disorder of haemostatic system,Response Rates,231,8338,158,1035
+Disorder of haemostatic system,Survival/Time-to-Event,167,8338,102,1035
+Disorder of haemostatic system,Symptoms/Pain,162,8338,115,1035
+Disorder of haemostatic system,Treatment Adherence,171,8338,108,1035
+Disorder of haemostatic system,Vital Signs/Physical Measures,235,8338,109,1035
+Disorder of immune function,Adverse Events/Safety,3546,24734,1447,2828
+Disorder of immune function,Biomarkers/Lab Values,3818,24734,1097,2828
+Disorder of immune function,Disease Activity Scores,3030,24734,933,2828
+Disorder of immune function,Disease Control,450,24734,346,2828
+Disorder of immune function,Dose-Finding,95,24734,83,2828
+Disorder of immune function,Functional Status,1098,24734,651,2828
+Disorder of immune function,Hospitalization/Healthcare Use,386,24734,169,2828
+Disorder of immune function,Imaging Outcomes,733,24734,318,2828
+Disorder of immune function,Immunogenicity,666,24734,310,2828
+Disorder of immune function,Mental Health Outcomes,313,24734,123,2828
+Disorder of immune function,Microbiological/Virological,133,24734,85,2828
+Disorder of immune function,Mortality,322,24734,237,2828
+Disorder of immune function,Other Clinical Endpoints,169,24734,106,2828
+Disorder of immune function,Pharmacokinetics,1475,24734,408,2828
+Disorder of immune function,Quality of Life/PRO,2396,24734,821,2828
+Disorder of immune function,Remission/Cure,572,24734,330,2828
+Disorder of immune function,Response Rates,2207,24734,922,2828
+Disorder of immune function,Survival/Time-to-Event,986,24734,521,2828
+Disorder of immune function,Symptoms/Pain,1136,24734,583,2828
+Disorder of immune function,Treatment Adherence,570,24734,285,2828
+Disorder of immune function,Vital Signs/Physical Measures,633,24734,310,2828
+Disorder of labour / delivery,Adverse Events/Safety,681,2567,185,349
+Disorder of labour / delivery,Biomarkers/Lab Values,233,2567,95,349
+Disorder of labour / delivery,Disease Activity Scores,24,2567,16,349
+Disorder of labour / delivery,Disease Control,40,2567,26,349
+Disorder of labour / delivery,Dose-Finding,3,2567,3,349
+Disorder of labour / delivery,Functional Status,83,2567,38,349
+Disorder of labour / delivery,Hospitalization/Healthcare Use,292,2567,123,349
+Disorder of labour / delivery,Imaging Outcomes,48,2567,26,349
+Disorder of labour / delivery,Immunogenicity,14,2567,4,349
+Disorder of labour / delivery,Mental Health Outcomes,53,2567,31,349
+Disorder of labour / delivery,Microbiological/Virological,23,2567,14,349
+Disorder of labour / delivery,Mortality,146,2567,67,349
+Disorder of labour / delivery,Other Clinical Endpoints,89,2567,58,349
+Disorder of labour / delivery,Pharmacokinetics,36,2567,20,349
+Disorder of labour / delivery,Quality of Life/PRO,174,2567,75,349
+Disorder of labour / delivery,Response Rates,38,2567,30,349
+Disorder of labour / delivery,Survival/Time-to-Event,123,2567,79,349
+Disorder of labour / delivery,Symptoms/Pain,131,2567,66,349
+Disorder of labour / delivery,Treatment Adherence,77,2567,36,349
+Disorder of labour / delivery,Vital Signs/Physical Measures,259,2567,124,349
+Disorder of skin,Adverse Events/Safety,2136,18357,1137,2899
+Disorder of skin,Biomarkers/Lab Values,1484,18357,467,2899
+Disorder of skin,Disease Activity Scores,3696,18357,1345,2899
+Disorder of skin,Disease Control,594,18357,403,2899
+Disorder of skin,Dose-Finding,11,18357,10,2899
+Disorder of skin,Functional Status,208,18357,107,2899
+Disorder of skin,Hospitalization/Healthcare Use,178,18357,88,2899
+Disorder of skin,Imaging Outcomes,327,18357,200,2899
+Disorder of skin,Immunogenicity,189,18357,134,2899
+Disorder of skin,Mental Health Outcomes,235,18357,128,2899
+Disorder of skin,Microbiological/Virological,118,18357,77,2899
+Disorder of skin,Mortality,16,18357,13,2899
+Disorder of skin,Other Clinical Endpoints,63,18357,52,2899
+Disorder of skin,Pharmacokinetics,801,18357,255,2899
+Disorder of skin,Quality of Life/PRO,2743,18357,1022,2899
+Disorder of skin,Remission/Cure,90,18357,72,2899
+Disorder of skin,Response Rates,2283,18357,1099,2899
+Disorder of skin,Survival/Time-to-Event,240,18357,175,2899
+Disorder of skin,Symptoms/Pain,2158,18357,1022,2899
+Disorder of skin,Treatment Adherence,228,18357,159,2899
+Disorder of skin,Vital Signs/Physical Measures,559,18357,241,2899
+Disorder of the genitourinary system,Adverse Events/Safety,3015,20888,1415,3334
+Disorder of the genitourinary system,Biomarkers/Lab Values,3940,20888,1163,3334
+Disorder of the genitourinary system,Disease Activity Scores,156,20888,111,3334
+Disorder of the genitourinary system,Disease Control,288,20888,229,3334
+Disorder of the genitourinary system,Dose-Finding,77,20888,62,3334
+Disorder of the genitourinary system,Functional Status,701,20888,355,3334
+Disorder of the genitourinary system,Hospitalization/Healthcare Use,775,20888,411,3334
+Disorder of the genitourinary system,Imaging Outcomes,605,20888,348,3334
+Disorder of the genitourinary system,Immunogenicity,109,20888,78,3334
+Disorder of the genitourinary system,Mental Health Outcomes,368,20888,173,3334
+Disorder of the genitourinary system,Microbiological/Virological,85,20888,60,3334
+Disorder of the genitourinary system,Mortality,241,20888,165,3334
+Disorder of the genitourinary system,Other Clinical Endpoints,355,20888,238,3334
+Disorder of the genitourinary system,Pharmacokinetics,1425,20888,315,3334
+Disorder of the genitourinary system,Quality of Life/PRO,2943,20888,974,3334
+Disorder of the genitourinary system,Remission/Cure,80,20888,61,3334
+Disorder of the genitourinary system,Response Rates,932,20888,563,3334
+Disorder of the genitourinary system,Survival/Time-to-Event,648,20888,379,3334
+Disorder of the genitourinary system,Symptoms/Pain,2645,20888,960,3334
+Disorder of the genitourinary system,Treatment Adherence,459,20888,280,3334
+Disorder of the genitourinary system,Vital Signs/Physical Measures,1041,20888,543,3334
+Infection,Adverse Events/Safety,11775,54343,4125,7180
+Infection,Biomarkers/Lab Values,7986,54343,2241,7180
+Infection,Disease Activity Scores,393,54343,283,7180
+Infection,Disease Control,951,54343,666,7180
+Infection,Dose-Finding,31,54343,27,7180
+Infection,Functional Status,393,54343,218,7180
+Infection,Hospitalization/Healthcare Use,2124,54343,858,7180
+Infection,Imaging Outcomes,408,54343,221,7180
+Infection,Immunogenicity,7592,54343,1734,7180
+Infection,Mental Health Outcomes,835,54343,324,7180
+Infection,Microbiological/Virological,3618,54343,2027,7180
+Infection,Mortality,1113,54343,724,7180
+Infection,Other Clinical Endpoints,508,54343,336,7180
+Infection,Pharmacokinetics,4997,54343,953,7180
+Infection,Quality of Life/PRO,2469,54343,956,7180
+Infection,Remission/Cure,347,54343,258,7180
+Infection,Response Rates,3070,54343,1592,7180
+Infection,Survival/Time-to-Event,1246,54343,723,7180
+Infection,Symptoms/Pain,1293,54343,682,7180
+Infection,Treatment Adherence,1740,54343,909,7180
+Infection,Vital Signs/Physical Measures,1454,54343,601,7180
+Injury,Adverse Events/Safety,463,3032,240,607
+Injury,Biomarkers/Lab Values,181,3032,68,607
+Injury,Disease Activity Scores,14,3032,10,607
+Injury,Disease Control,34,3032,28,607
+Injury,Dose-Finding,1,3032,1,607
+Injury,Functional Status,358,3032,151,607
+Injury,Hospitalization/Healthcare Use,179,3032,88,607
+Injury,Imaging Outcomes,148,3032,69,607
+Injury,Immunogenicity,4,3032,3,607
+Injury,Mental Health Outcomes,373,3032,118,607
+Injury,Microbiological/Virological,9,3032,7,607
+Injury,Mortality,71,3032,45,607
+Injury,Other Clinical Endpoints,81,3032,51,607
+Injury,Pharmacokinetics,69,3032,20,607
+Injury,Quality of Life/PRO,460,3032,220,607
+Injury,Remission/Cure,8,3032,6,607
+Injury,Response Rates,44,3032,34,607
+Injury,Survival/Time-to-Event,44,3032,40,607
+Injury,Symptoms/Pain,238,3032,129,607
+Injury,Treatment Adherence,143,3032,83,607
+Injury,Vital Signs/Physical Measures,110,3032,58,607
+Mental illness,Adverse Events/Safety,2193,42374,1314,7528
+Mental illness,Biomarkers/Lab Values,3158,42374,1236,7528
+Mental illness,Disease Activity Scores,512,42374,418,7528
+Mental illness,Disease Control,95,42374,64,7528
+Mental illness,Dose-Finding,32,42374,27,7528
+Mental illness,Functional Status,1826,42374,1038,7528
+Mental illness,Hospitalization/Healthcare Use,738,42374,425,7528
+Mental illness,Imaging Outcomes,730,42374,447,7528
+Mental illness,Immunogenicity,26,42374,21,7528
+Mental illness,Mental Health Outcomes,13560,42374,4446,7528
+Mental illness,Microbiological/Virological,35,42374,30,7528
+Mental illness,Mortality,104,42374,59,7528
+Mental illness,Other Clinical Endpoints,719,42374,515,7528
+Mental illness,Pharmacokinetics,1205,42374,300,7528
+Mental illness,Quality of Life/PRO,6866,42374,2817,7528
+Mental illness,Remission/Cure,358,42374,310,7528
+Mental illness,Response Rates,1348,42374,1017,7528
+Mental illness,Survival/Time-to-Event,266,42374,215,7528
+Mental illness,Symptoms/Pain,3472,42374,1842,7528
+Mental illness,Treatment Adherence,3238,42374,1737,7528
+Mental illness,Vital Signs/Physical Measures,1893,42374,790,7528
+Musculoskeletal disorder,Adverse Events/Safety,2424,23388,1263,3508
+Musculoskeletal disorder,Biomarkers/Lab Values,2430,23388,819,3508
+Musculoskeletal disorder,Disease Activity Scores,1375,23388,388,3508
+Musculoskeletal disorder,Disease Control,235,23388,185,3508
+Musculoskeletal disorder,Dose-Finding,39,23388,24,3508
+Musculoskeletal disorder,Functional Status,2909,23388,1393,3508
+Musculoskeletal disorder,Hospitalization/Healthcare Use,583,23388,320,3508
+Musculoskeletal disorder,Imaging Outcomes,1662,23388,776,3508
+Musculoskeletal disorder,Immunogenicity,698,23388,208,3508
+Musculoskeletal disorder,Mental Health Outcomes,565,23388,273,3508
+Musculoskeletal disorder,Microbiological/Virological,25,23388,16,3508
+Musculoskeletal disorder,Mortality,80,23388,59,3508
+Musculoskeletal disorder,Other Clinical Endpoints,147,23388,101,3508
+Musculoskeletal disorder,Pharmacokinetics,561,23388,201,3508
+Musculoskeletal disorder,Quality of Life/PRO,3443,23388,1402,3508
+Musculoskeletal disorder,Remission/Cure,114,23388,80,3508
+Musculoskeletal disorder,Response Rates,1231,23388,528,3508
+Musculoskeletal disorder,Survival/Time-to-Event,364,23388,258,3508
+Musculoskeletal disorder,Symptoms/Pain,3521,23388,1651,3508
+Musculoskeletal disorder,Treatment Adherence,505,23388,307,3508
+Musculoskeletal disorder,Vital Signs/Physical Measures,477,23388,276,3508
+Neoplastic disease,Adverse Events/Safety,16791,97780,9476,16666
+Neoplastic disease,Biomarkers/Lab Values,7927,97780,3438,16666
+Neoplastic disease,Disease Activity Scores,386,97780,278,16666
+Neoplastic disease,Disease Control,3374,97780,2695,16666
+Neoplastic disease,Dose-Finding,1143,97780,1064,16666
+Neoplastic disease,Functional Status,1203,97780,702,16666
+Neoplastic disease,Hospitalization/Healthcare Use,1064,97780,616,16666
+Neoplastic disease,Imaging Outcomes,2331,97780,1219,16666
+Neoplastic disease,Immunogenicity,1750,97780,1119,16666
+Neoplastic disease,Mental Health Outcomes,1195,97780,537,16666
+Neoplastic disease,Microbiological/Virological,153,97780,113,16666
+Neoplastic disease,Mortality,1393,97780,1174,16666
+Neoplastic disease,Other Clinical Endpoints,664,97780,462,16666
+Neoplastic disease,Pharmacokinetics,11061,97780,2447,16666
+Neoplastic disease,Quality of Life/PRO,6277,97780,2453,16666
+Neoplastic disease,Remission/Cure,476,97780,389,16666
+Neoplastic disease,Response Rates,15244,97780,9376,16666
+Neoplastic disease,Survival/Time-to-Event,20153,97780,9126,16666
+Neoplastic disease,Symptoms/Pain,2269,97780,1205,16666
+Neoplastic disease,Treatment Adherence,1541,97780,955,16666
+Neoplastic disease,Vital Signs/Physical Measures,1385,97780,681,16666
+Neurological disorder,Adverse Events/Safety,4706,41898,2355,6573
+Neurological disorder,Biomarkers/Lab Values,3391,41898,1179,6573
+Neurological disorder,Disease Activity Scores,1446,41898,852,6573
+Neurological disorder,Disease Control,380,41898,289,6573
+Neurological disorder,Dose-Finding,82,41898,69,6573
+Neurological disorder,Functional Status,6191,41898,2444,6573
+Neurological disorder,Hospitalization/Healthcare Use,762,41898,395,6573
+Neurological disorder,Imaging Outcomes,1931,41898,873,6573
+Neurological disorder,Immunogenicity,642,41898,238,6573
+Neurological disorder,Mental Health Outcomes,4219,41898,1615,6573
+Neurological disorder,Microbiological/Virological,58,41898,35,6573
+Neurological disorder,Mortality,401,41898,265,6573
+Neurological disorder,Other Clinical Endpoints,273,41898,204,6573
+Neurological disorder,Pharmacokinetics,1750,41898,527,6573
+Neurological disorder,Quality of Life/PRO,5518,41898,2261,6573
+Neurological disorder,Remission/Cure,60,41898,55,6573
+Neurological disorder,Response Rates,1147,41898,686,6573
+Neurological disorder,Survival/Time-to-Event,710,41898,453,6573
+Neurological disorder,Symptoms/Pain,5506,41898,2325,6573
+Neurological disorder,Treatment Adherence,970,41898,632,6573
+Neurological disorder,Vital Signs/Physical Measures,1755,41898,787,6573
+Procedure,Adverse Events/Safety,2313,11094,1078,2269
+Procedure,Biomarkers/Lab Values,1055,11094,431,2269
+Procedure,Disease Activity Scores,95,11094,65,2269
+Procedure,Disease Control,120,11094,90,2269
+Procedure,Dose-Finding,49,11094,32,2269
+Procedure,Functional Status,579,11094,337,2269
+Procedure,Hospitalization/Healthcare Use,809,11094,433,2269
+Procedure,Imaging Outcomes,359,11094,210,2269
+Procedure,Immunogenicity,34,11094,30,2269
+Procedure,Mental Health Outcomes,400,11094,177,2269
+Procedure,Microbiological/Virological,116,11094,83,2269
+Procedure,Mortality,196,11094,147,2269
+Procedure,Other Clinical Endpoints,229,11094,172,2269
+Procedure,Pharmacokinetics,603,11094,180,2269
+Procedure,Quality of Life/PRO,1102,11094,522,2269
+Procedure,Remission/Cure,22,11094,15,2269
+Procedure,Response Rates,217,11094,148,2269
+Procedure,Survival/Time-to-Event,396,11094,255,2269
+Procedure,Symptoms/Pain,958,11094,513,2269
+Procedure,Treatment Adherence,302,11094,182,2269
+Procedure,Vital Signs/Physical Measures,1140,11094,512,2269
+Respiratory disease,Adverse Events/Safety,3835,29474,1856,4170
+Respiratory disease,Biomarkers/Lab Values,4033,29474,1335,4170
+Respiratory disease,Disease Activity Scores,270,29474,203,4170
+Respiratory disease,Disease Control,1442,29474,834,4170
+Respiratory disease,Dose-Finding,51,29474,41,4170
+Respiratory disease,Functional Status,1799,29474,1012,4170
+Respiratory disease,Hospitalization/Healthcare Use,1523,29474,688,4170
+Respiratory disease,Imaging Outcomes,634,29474,310,4170
+Respiratory disease,Immunogenicity,518,29474,227,4170
+Respiratory disease,Mental Health Outcomes,310,29474,152,4170
+Respiratory disease,Microbiological/Virological,205,29474,135,4170
+Respiratory disease,Mortality,519,29474,329,4170
+Respiratory disease,Other Clinical Endpoints,197,29474,136,4170
+Respiratory disease,Pharmacokinetics,2076,29474,541,4170
+Respiratory disease,Quality of Life/PRO,2589,29474,1231,4170
+Respiratory disease,Remission/Cure,23,29474,18,4170
+Respiratory disease,Response Rates,421,29474,286,4170
+Respiratory disease,Survival/Time-to-Event,731,29474,476,4170
+Respiratory disease,Symptoms/Pain,2663,29474,1167,4170
+Respiratory disease,Treatment Adherence,881,29474,550,4170
+Respiratory disease,Vital Signs/Physical Measures,4754,29474,1622,4170
+Situation with explicit context,Adverse Events/Safety,3540,28346,1605,4737
+Situation with explicit context,Biomarkers/Lab Values,2790,28346,1072,4737
+Situation with explicit context,Disease Activity Scores,142,28346,91,4737
+Situation with explicit context,Disease Control,171,28346,112,4737
+Situation with explicit context,Dose-Finding,13,28346,12,4737
+Situation with explicit context,Functional Status,1251,28346,556,4737
+Situation with explicit context,Hospitalization/Healthcare Use,738,28346,387,4737
+Situation with explicit context,Imaging Outcomes,456,28346,249,4737
+Situation with explicit context,Immunogenicity,1277,28346,335,4737
+Situation with explicit context,Mental Health Outcomes,1590,28346,636,4737
+Situation with explicit context,Microbiological/Virological,225,28346,123,4737
+Situation with explicit context,Mortality,131,28346,97,4737
+Situation with explicit context,Other Clinical Endpoints,368,28346,263,4737
+Situation with explicit context,Pharmacokinetics,8292,28346,1597,4737
+Situation with explicit context,Quality of Life/PRO,3254,28346,1127,4737
+Situation with explicit context,Remission/Cure,8,28346,8,4737
+Situation with explicit context,Response Rates,219,28346,154,4737
+Situation with explicit context,Survival/Time-to-Event,222,28346,133,4737
+Situation with explicit context,Symptoms/Pain,1084,28346,576,4737
+Situation with explicit context,Treatment Adherence,1109,28346,600,4737
+Situation with explicit context,Vital Signs/Physical Measures,1466,28346,711,4737
+Sleep disorder,Adverse Events/Safety,368,6025,203,1007
+Sleep disorder,Biomarkers/Lab Values,401,6025,165,1007
+Sleep disorder,Disease Activity Scores,131,6025,112,1007
+Sleep disorder,Disease Control,62,6025,53,1007
+Sleep disorder,Dose-Finding,7,6025,5,1007
+Sleep disorder,Functional Status,310,6025,162,1007
+Sleep disorder,Hospitalization/Healthcare Use,95,6025,59,1007
+Sleep disorder,Imaging Outcomes,88,6025,49,1007
+Sleep disorder,Immunogenicity,13,6025,4,1007
+Sleep disorder,Mental Health Outcomes,627,6025,251,1007
+Sleep disorder,Microbiological/Virological,4,6025,4,1007
+Sleep disorder,Mortality,27,6025,12,1007
+Sleep disorder,Other Clinical Endpoints,57,6025,41,1007
+Sleep disorder,Pharmacokinetics,125,6025,37,1007
+Sleep disorder,Quality of Life/PRO,1912,6025,562,1007
+Sleep disorder,Remission/Cure,10,6025,9,1007
+Sleep disorder,Response Rates,96,6025,64,1007
+Sleep disorder,Survival/Time-to-Event,26,6025,19,1007
+Sleep disorder,Symptoms/Pain,959,6025,474,1007
+Sleep disorder,Treatment Adherence,264,6025,146,1007
+Sleep disorder,Vital Signs/Physical Measures,443,6025,218,1007

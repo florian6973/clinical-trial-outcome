@@ -1,0 +1,46 @@
+area_or_category,higher,n1,N1,lower,n2,N2,gap_pp,tie_bound_pp,min_gap_at_1pp,min_gap_at_2pp,min_gap_at_5pp,min_gap_at_10pp,min_gap_at_20pp
+Blood disease,Adverse Events/Safety,1008,1661,Biomarkers/Lab Values,817,1661,11.4991,5.7495,9.4991,7.4991,1.4991,-8.5009,-28.5009
+Cardiovascular disease,Adverse Events/Safety,2444,5606,Biomarkers/Lab Values,1992,5606,8.0628,4.0314,6.0628,4.0628,-1.9372,-11.9372,-31.9372
+Clinical finding,Symptoms/Pain,1407,2162,Adverse Events/Safety,887,2162,24.0518,12.0259,22.0518,20.0518,14.0518,4.0518,-15.9482
+Congenital disease,Biomarkers/Lab Values,217,309,Adverse Events/Safety,162,309,17.7994,8.8997,15.7994,13.7994,7.7994,-2.2006,-22.2006
+Disorder of body system,Biomarkers/Lab Values,78,225,Vital Signs/Physical Measures,77,225,0.4444,0.2222,-1.5556,-3.5556,-9.5556,-19.5556,-39.5556
+Disorder of digestive system,Adverse Events/Safety,1549,3792,Biomarkers/Lab Values,1148,3792,10.5749,5.2874,8.5749,6.5749,0.5749,-9.4251,-29.4251
+Disorder of ear,Functional Status,247,592,Quality of Life/PRO,245,592,0.3378,0.1689,-1.6622,-3.6622,-9.6622,-19.6622,-39.6622
+Disorder of endocrine system,Biomarkers/Lab Values,4066,6331,Vital Signs/Physical Measures,2210,6331,29.3161,14.658,27.3161,25.3161,19.3161,9.3161,-10.6839
+Disorder of eye,Functional Status,1257,3203,Quality of Life/PRO,976,3203,8.773,4.3865,6.773,4.773,-1.227,-11.227,-31.227
+Disorder of haemostatic system,Adverse Events/Safety,772,1035,Biomarkers/Lab Values,327,1035,42.9952,21.4976,40.9952,38.9952,32.9952,22.9952,2.9952
+Disorder of immune function,Adverse Events/Safety,1447,2828,Biomarkers/Lab Values,1097,2828,12.3762,6.1881,10.3762,8.3762,2.3762,-7.6238,-27.6238
+Disorder of labour / delivery,Adverse Events/Safety,185,349,Vital Signs/Physical Measures,124,349,17.4785,8.7393,15.4785,13.4785,7.4785,-2.5215,-22.5215
+Disorder of skin,Disease Activity Scores,1345,2899,Adverse Events/Safety,1137,2899,7.1749,3.5874,5.1749,3.1749,-2.8251,-12.8251,-32.8251
+Disorder of the genitourinary system,Adverse Events/Safety,1415,3334,Biomarkers/Lab Values,1163,3334,7.5585,3.7792,5.5585,3.5585,-2.4415,-12.4415,-32.4415
+Infection,Adverse Events/Safety,4125,7180,Biomarkers/Lab Values,2241,7180,26.2396,13.1198,24.2396,22.2396,16.2396,6.2396,-13.7604
+Injury,Adverse Events/Safety,240,607,Quality of Life/PRO,220,607,3.2949,1.6474,1.2949,-0.7051,-6.7051,-16.7051,-36.7051
+Mental illness,Mental Health Outcomes,4446,7528,Quality of Life/PRO,2817,7528,21.6392,10.8196,19.6392,17.6392,11.6392,1.6392,-18.3608
+Musculoskeletal disorder,Symptoms/Pain,1651,3508,Quality of Life/PRO,1402,3508,7.0981,3.549,5.0981,3.0981,-2.9019,-12.9019,-32.9019
+Neoplastic disease,Adverse Events/Safety,9476,16666,Response Rates,9376,16666,0.6,0.3,-1.4,-3.4,-9.4,-19.4,-39.4
+Neurological disorder,Functional Status,2444,6573,Adverse Events/Safety,2355,6573,1.354,0.677,-0.646,-2.646,-8.646,-18.646,-38.646
+Procedure,Adverse Events/Safety,1078,2269,Quality of Life/PRO,522,2269,24.5042,12.2521,22.5042,20.5042,14.5042,4.5042,-15.4958
+Respiratory disease,Adverse Events/Safety,1856,4170,Vital Signs/Physical Measures,1622,4170,5.6115,2.8058,3.6115,1.6115,-4.3885,-14.3885,-34.3885
+Situation with explicit context,Adverse Events/Safety,1605,4737,Pharmacokinetics,1597,4737,0.1689,0.0844,-1.8311,-3.8311,-9.8311,-19.8311,-39.8311
+Sleep disorder,Quality of Life/PRO,562,1007,Symptoms/Pain,474,1007,8.7388,4.3694,6.7388,4.7388,-1.2612,-11.2612,-31.2612
+Adverse Events/Safety,Phase 1,3524,5804,Phase 3,6553,12737,9.2682,4.6341,7.2682,5.2682,-0.7318,-10.7318,-30.7318
+Biomarkers/Lab Values,Phase 3,3942,12737,Phase 1,1744,5804,0.901,0.4505,-1.099,-3.099,-9.099,-19.099,-39.099
+Disease Activity Scores,Phase 3,1846,12737,Phase 1,119,5804,12.4429,6.2214,10.4429,8.4429,2.4429,-7.5571,-22.0503
+Disease Control,Phase 3,1686,12737,Phase 1,258,5804,8.7918,4.3959,6.7918,4.7918,-1.2082,-11.2082,-24.4452
+Dose-Finding,Phase 1,359,5804,Phase 3,190,12737,4.6937,2.3468,2.6937,0.6937,-5.3063,-11.4917,-21.4917
+Functional Status,Phase 3,1964,12737,Phase 1,276,5804,10.6643,5.3322,8.6643,6.6643,0.6643,-9.3357,-24.7553
+Hospitalization/Healthcare Use,Phase 3,897,12737,Phase 1,47,5804,6.2327,3.1163,4.2327,2.2327,-3.7673,-10.8098,-20.8098
+Imaging Outcomes,Phase 3,1100,12737,Phase 1,279,5804,3.8292,1.9146,1.8292,-0.1708,-6.1708,-14.807,-24.807
+Immunogenicity,Phase 1,731,5804,Phase 3,1555,12737,0.3862,0.1931,-1.6138,-3.6138,-9.6138,-19.6138,-32.2085
+Mental Health Outcomes,Phase 3,1177,12737,Phase 1,247,5804,4.9851,2.4926,2.9851,0.9851,-5.0149,-14.2557,-24.2557
+Microbiological/Virological,Phase 3,675,12737,Phase 1,151,5804,2.6979,1.3489,0.6979,-1.3021,-7.3021,-12.6017,-22.6017
+Mortality,Phase 3,977,12737,Phase 1,70,5804,6.4645,3.2323,4.4645,2.4645,-3.5355,-11.2061,-21.2061
+Other Clinical Endpoints,Phase 3,242,12737,Phase 1,76,5804,0.5905,0.2953,-1.4095,-3.3094,-6.3094,-11.3094,-21.3094
+Pharmacokinetics,Phase 1,3510,5804,Phase 3,1205,12737,51.0149,25.5075,49.0149,47.0149,41.0149,31.0149,11.0149
+Quality of Life/PRO,Phase 3,3694,12737,Phase 1,306,5804,23.7299,11.8649,21.7299,19.7299,13.7299,3.7299,-16.2701
+Remission/Cure,Phase 3,702,12737,Phase 1,31,5804,4.9774,2.4887,2.9774,0.9774,-5.0226,-10.5341,-20.5341
+Response Rates,Phase 3,4441,12737,Phase 1,1096,5804,15.9834,7.9917,13.9834,11.9834,5.9834,-4.0166,-24.0166
+Survival/Time-to-Event,Phase 3,2830,12737,Phase 1,623,5804,11.4848,5.7424,9.4848,7.4848,1.4848,-8.5152,-28.5152
+Symptoms/Pain,Phase 3,3406,12737,Phase 1,341,5804,20.8657,10.4329,18.8657,16.8657,10.8657,0.8657,-19.1343
+Treatment Adherence,Phase 3,901,12737,Phase 1,154,5804,4.4205,2.2103,2.4205,0.4205,-5.5795,-12.6533,-22.6533
+Vital Signs/Physical Measures,Phase 3,2255,12737,Phase 1,899,5804,2.215,1.1075,0.215,-1.785,-7.785,-17.785,-35.4893

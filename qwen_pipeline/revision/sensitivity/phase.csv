@@ -1,0 +1,148 @@
+phase,outcome_category,n_trials,total_trials_in_phase,pct_trials_with_category,rank_within_phase
+Phase 1,Adverse Events/Safety,3524,5804,60.716747,1
+Phase 1,Biomarkers/Lab Values,1744,5804,30.048243,3
+Phase 1,Quality of Life/PRO,306,5804,5.272226,10
+Phase 1,Pharmacokinetics,3510,5804,60.475534,2
+Phase 1,Symptoms/Pain,341,5804,5.875258,9
+Phase 1,Response Rates,1096,5804,18.883529,4
+Phase 1,Survival/Time-to-Event,623,5804,10.733977,7
+Phase 1,Vital Signs/Physical Measures,899,5804,15.489318,5
+Phase 1,Mental Health Outcomes,247,5804,4.255686,14
+Phase 1,Functional Status,276,5804,4.755341,12
+Phase 1,Imaging Outcomes,279,5804,4.807030,11
+Phase 1,Disease Activity Scores,119,5804,2.050310,17
+Phase 1,Immunogenicity,731,5804,12.594762,6
+Phase 1,Treatment Adherence,154,5804,2.653343,15
+Phase 1,Hospitalization/Healthcare Use,47,5804,0.809786,20
+Phase 1,Disease Control,258,5804,4.445210,13
+Phase 1,Mortality,70,5804,1.206065,19
+Phase 1,Microbiological/Virological,151,5804,2.601654,16
+Phase 1,Other Clinical Endpoints,76,5804,1.309442,18
+Phase 1,Remission/Cure,31,5804,0.534114,21
+Phase 1,Dose-Finding,359,5804,6.185389,8
+Phase 1/2,Adverse Events/Safety,2450,3697,66.269949,1
+Phase 1/2,Biomarkers/Lab Values,1017,3697,27.508791,4
+Phase 1/2,Quality of Life/PRO,322,3697,8.709765,12
+Phase 1/2,Pharmacokinetics,817,3697,22.098999,5
+Phase 1/2,Symptoms/Pain,345,3697,9.331891,11
+Phase 1/2,Response Rates,1638,3697,44.306194,2
+Phase 1/2,Survival/Time-to-Event,1286,3697,34.784961,3
+Phase 1/2,Vital Signs/Physical Measures,307,3697,8.304030,13
+Phase 1/2,Mental Health Outcomes,172,3697,4.652421,16
+Phase 1/2,Functional Status,362,3697,9.791723,9
+Phase 1/2,Imaging Outcomes,354,3697,9.575331,10
+Phase 1/2,Disease Activity Scores,186,3697,5.031106,14
+Phase 1/2,Immunogenicity,454,3697,12.280227,7
+Phase 1/2,Treatment Adherence,130,3697,3.516365,17
+Phase 1/2,Hospitalization/Healthcare Use,76,3697,2.055721,20
+Phase 1/2,Disease Control,448,3697,12.117933,8
+Phase 1/2,Mortality,186,3697,5.031106,14
+Phase 1/2,Microbiological/Virological,121,3697,3.272924,18
+Phase 1/2,Other Clinical Endpoints,58,3697,1.568840,21
+Phase 1/2,Remission/Cure,77,3697,2.082770,19
+Phase 1/2,Dose-Finding,601,3697,16.256424,6
+Phase 2,Adverse Events/Safety,8964,17715,50.601185,1
+Phase 2,Biomarkers/Lab Values,5583,17715,31.515665,4
+Phase 2,Quality of Life/PRO,2651,17715,14.964719,6
+Phase 2,Pharmacokinetics,2413,17715,13.621225,7
+Phase 2,Symptoms/Pain,2932,17715,16.550946,5
+Phase 2,Response Rates,7575,17715,42.760373,2
+Phase 2,Survival/Time-to-Event,6090,17715,34.377646,3
+Phase 2,Vital Signs/Physical Measures,2101,17715,11.860006,9
+Phase 2,Mental Health Outcomes,1325,17715,7.479537,14
+Phase 2,Functional Status,1822,17715,10.285069,10
+Phase 2,Imaging Outcomes,1572,17715,8.873836,12
+Phase 2,Disease Activity Scores,1717,17715,9.692351,11
+Phase 2,Immunogenicity,1353,17715,7.637595,13
+Phase 2,Treatment Adherence,937,17715,5.289303,16
+Phase 2,Hospitalization/Healthcare Use,616,17715,3.477279,19
+Phase 2,Disease Control,2136,17715,12.057578,8
+Phase 2,Mortality,1061,17715,5.989275,15
+Phase 2,Microbiological/Virological,716,17715,4.041773,17
+Phase 2,Other Clinical Endpoints,233,17715,1.315270,20
+Phase 2,Remission/Cure,645,17715,3.640982,18
+Phase 2,Dose-Finding,172,17715,0.970929,21
+Phase 2/3,Adverse Events/Safety,523,1241,42.143433,1
+Phase 2/3,Biomarkers/Lab Values,379,1241,30.539887,2
+Phase 2/3,Quality of Life/PRO,263,1241,21.192587,5
+Phase 2/3,Pharmacokinetics,113,1241,9.105560,15
+Phase 2/3,Symptoms/Pain,316,1241,25.463336,3
+Phase 2/3,Response Rates,279,1241,22.481869,4
+Phase 2/3,Survival/Time-to-Event,213,1241,17.163578,6
+Phase 2/3,Vital Signs/Physical Measures,197,1241,15.874295,7
+Phase 2/3,Mental Health Outcomes,135,1241,10.878324,10
+Phase 2/3,Functional Status,187,1241,15.068493,8
+Phase 2/3,Imaging Outcomes,130,1241,10.475423,12
+Phase 2/3,Disease Activity Scores,145,1241,11.684126,9
+Phase 2/3,Immunogenicity,80,1241,6.446414,18
+Phase 2/3,Treatment Adherence,107,1241,8.622079,16
+Phase 2/3,Hospitalization/Healthcare Use,133,1241,10.717164,11
+Phase 2/3,Disease Control,120,1241,9.669621,13
+Phase 2/3,Mortality,114,1241,9.186140,14
+Phase 2/3,Microbiological/Virological,84,1241,6.768735,17
+Phase 2/3,Other Clinical Endpoints,30,1241,2.417405,20
+Phase 2/3,Remission/Cure,55,1241,4.431910,19
+Phase 2/3,Dose-Finding,12,1241,0.966962,21
+Phase 3,Adverse Events/Safety,6553,12737,51.448536,1
+Phase 3,Biomarkers/Lab Values,3942,12737,30.949203,3
+Phase 3,Quality of Life/PRO,3694,12737,29.002120,4
+Phase 3,Pharmacokinetics,1205,12737,9.460627,12
+Phase 3,Symptoms/Pain,3406,12737,26.740991,5
+Phase 3,Response Rates,4441,12737,34.866923,2
+Phase 3,Survival/Time-to-Event,2830,12737,22.218733,6
+Phase 3,Vital Signs/Physical Measures,2255,12737,17.704326,7
+Phase 3,Mental Health Outcomes,1177,12737,9.240795,13
+Phase 3,Functional Status,1964,12737,15.419644,8
+Phase 3,Imaging Outcomes,1100,12737,8.636257,14
+Phase 3,Disease Activity Scores,1846,12737,14.493209,9
+Phase 3,Immunogenicity,1555,12737,12.208526,11
+Phase 3,Treatment Adherence,901,12737,7.073879,16
+Phase 3,Hospitalization/Healthcare Use,897,12737,7.042475,17
+Phase 3,Disease Control,1686,12737,13.237026,10
+Phase 3,Mortality,977,12737,7.670566,15
+Phase 3,Microbiological/Virological,675,12737,5.299521,19
+Phase 3,Other Clinical Endpoints,242,12737,1.899976,20
+Phase 3,Remission/Cure,702,12737,5.511502,18
+Phase 3,Dose-Finding,190,12737,1.491717,21
+Phase 4,Adverse Events/Safety,2851,7428,38.381799,1
+Phase 4,Biomarkers/Lab Values,2158,7428,29.052235,2
+Phase 4,Quality of Life/PRO,1795,7428,24.165320,4
+Phase 4,Pharmacokinetics,487,7428,6.556274,15
+Phase 4,Symptoms/Pain,2153,7428,28.984922,3
+Phase 4,Response Rates,1023,7428,13.772213,6
+Phase 4,Survival/Time-to-Event,545,7428,7.337103,13
+Phase 4,Vital Signs/Physical Measures,1226,7428,16.505116,5
+Phase 4,Mental Health Outcomes,912,7428,12.277868,8
+Phase 4,Functional Status,971,7428,13.072159,7
+Phase 4,Imaging Outcomes,713,7428,9.598815,10
+Phase 4,Disease Activity Scores,699,7428,9.410339,11
+Phase 4,Immunogenicity,344,7428,4.631125,16
+Phase 4,Treatment Adherence,698,7428,9.396877,12
+Phase 4,Hospitalization/Healthcare Use,769,7428,10.352719,9
+Phase 4,Disease Control,540,7428,7.269790,14
+Phase 4,Mortality,289,7428,3.890684,18
+Phase 4,Microbiological/Virological,325,7428,4.375337,17
+Phase 4,Other Clinical Endpoints,217,7428,2.921379,19
+Phase 4,Remission/Cure,212,7428,2.854066,20
+Phase 4,Dose-Finding,104,7428,1.400108,21
+Unknown,Adverse Events/Safety,6995,24805,28.199960,2
+Unknown,Biomarkers/Lab Values,5303,24805,21.378754,3
+Unknown,Quality of Life/PRO,8810,24805,35.517033,1
+Unknown,Pharmacokinetics,462,24805,1.862528,18
+Unknown,Symptoms/Pain,5079,24805,20.475711,5
+Unknown,Response Rates,2026,24805,8.167708,12
+Unknown,Survival/Time-to-Event,1597,24805,6.438218,14
+Unknown,Vital Signs/Physical Measures,3656,24805,14.738964,8
+Unknown,Mental Health Outcomes,4197,24805,16.919976,7
+Unknown,Functional Status,5110,24805,20.600685,4
+Unknown,Imaging Outcomes,3021,24805,12.178996,9
+Unknown,Disease Activity Scores,1295,24805,5.220722,15
+Unknown,Immunogenicity,200,24805,0.806289,20
+Unknown,Treatment Adherence,4203,24805,16.944164,6
+Unknown,Hospitalization/Healthcare Use,2915,24805,11.751663,10
+Unknown,Disease Control,1894,24805,7.635557,13
+Unknown,Mortality,1116,24805,4.499093,16
+Unknown,Microbiological/Virological,605,24805,2.439024,17
+Unknown,Other Clinical Endpoints,2213,24805,8.921588,11
+Unknown,Remission/Cure,264,24805,1.064302,19
+Unknown,Dose-Finding,192,24805,0.774037,21
