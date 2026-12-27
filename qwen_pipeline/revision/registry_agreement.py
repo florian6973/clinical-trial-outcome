@@ -1,69 +1,29 @@
-"""Reproduce the aggregate comparison in Figure 2 from local, pre-adjudication data."""
-import argparse
-import csv
-import json
-import math
-import sys
+import numpy as np,re,csv,collections,itertools,math
 from collections import Counter
-from pathlib import Path
-
-
-def clean(text):
-    return " ".join(text.lower().split())
-
-
-def wilson(matches, total):
-    z = 1.96
-    p = matches / total
-    center = p + z**2 / (2 * total)
-    radius = z * math.sqrt(p * (1 - p) / total + z**2 / (4 * total**2))
-    return [round(100 * (center + sign * radius) / (1 + z**2 / total), 1)
-            for sign in (-1, 1)]
-
-
-def compare(cases, key):
-    fields = {"concept": "outcome_normalized", "category": "outcome_category",
-              "assessment": "outcome_coa_type"}
-    reviewers = {"Florent": "FP", "Patrick": "PP"}
-    ids = {r["case"] for r in cases}
-    if len(cases) != 150 or len(ids) != 150 or len({key[i]["nct_id"] for i in ids}) != 150:
-        raise ValueError("Expected 150 distinct audit cases and trials")
-    counts = Counter()
-    matches = Counter()
-    pairs = Counter()
-    for row in cases:
-        source = key[row["case"]]
-        pair = row["pair"].split(" / ")
-        if len(set(pair)) != 2 or len(pair) != 2:
-            raise ValueError("Expected two distinct reviewers")
-        pairs[tuple(sorted(pair))] += 1
-        for side, person in zip(("first", "second"), pair):
-            if person not in reviewers:
-                continue
-            code = reviewers[person]
-            counts[code] += 1
-            for field, column in fields.items():
-                a, b = clean(row[side + "_" + field]), clean(source[column])
-                if not a or not b:
-                    raise ValueError("Missing rating or assignment")
-                matches[field, code] += int(a == b)
-    if counts != {"FP": 100, "PP": 100} or pairs[("Florent", "Patrick")] != 50:
-        raise ValueError("Unexpected reviewer allocation")
-    for field in fields:
-        for code in reviewers.values():
-            n, k = counts[code], matches[field, code]
-            yield [field, code, k, n, *wilson(k, n)]
-
-
-if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("cases", type=Path)
-    parser.add_argument("key", type=Path)
-    args = parser.parse_args()
-    with args.cases.open(encoding="utf-8-sig", newline="") as handle:
-        cases = list(csv.DictReader(handle))
-    key = {r["id"]: r for r in json.loads(args.key.read_text(encoding="utf-8"))}
-    rows = list(compare(cases, key))
-    writer = csv.writer(sys.stdout, lineterminator="\n")
-    writer.writerow(["field", "reviewer", "matches", "n", "lower95_pct", "upper95_pct"])
-    writer.writerows(rows)
+import sys
+data=sorted(csv.DictReader(open(sys.argv[1])),key=lambda x:x['case'])
+assert len(set(x['case'] for x in data))==len(data)==150
+def norm(x):return ' '.join(x.lower().split())
+def f1(x,y):
+ a,b=[Counter(re.findall(r'\w+',norm(s))) for s in [x,y]]
+ return 2*sum((a&b).values())/(sum(a.values())+sum(b.values()))
+def ci(a,n):
+ z=1.96;p=a/n;w=z*math.sqrt(p*(1-p)/n+z*z/(4*n*n));m=p+z*z/(2*n)
+ return '/'.join(f'{100*(m+i*w)/(1+z*z/n):.1f}' for i in [-1,1])
+def record(x,i):
+ g=x['concept'+str(i)];v=[x[k+'_concept'] for k in ['Archive','Title','Prefix']]
+ return [norm(z)==norm(g) for z in v]+[norm(x['Archive_'+s])==norm(x[s+str(i)]) for s in ['category','assessment']]+[f1(z,g) for z in v]
+y=np.array([[record(x,i) for i in range(2)] for x in data])
+pairs=sorted(set(x['pair'] for x in data))
+gen=np.random.default_rng(20261222)
+ix=np.hstack([gen.choice([j for j,x in enumerate(data) if x['pair']==pair],size=(10000,50)) for pair in pairs])
+print('total',y.sum((0,1)),np.percentile(y.mean(1)[ix,:5].mean(1)*100,[2.5,97.5],axis=0))
+fields=['concept','title','prefix','category','assessment']
+with open('registry_agreement.csv','w',newline='') as f:
+ w=csv.writer(f);w.writerow(['field','reviewer','matches','n','lower95_pct','upper95_pct','method'])
+ for who,who_id in [('James','JB'),('Florent','FP'),('Patrick','PP')]:
+  z=np.array([y[j,x['pair'].split(' / ').index(who)] for j,x in enumerate(data) if who in x['pair']])
+  assert len(z)==100
+  for field,k in zip(fields,z.sum(0)[:5]):w.writerow([field,who_id,int(k),100,*ci(k,100).split('/'),'Wilson'])
+ for field,k,bounds in zip(fields,y.sum((0,1))[:5],np.percentile(y.mean(1)[ix,:5].mean(1)*100,[2.5,97.5],axis=0).T):
+  w.writerow([field,'pooled',int(k),300,*[round(x,1) for x in bounds],'paired bootstrap'])

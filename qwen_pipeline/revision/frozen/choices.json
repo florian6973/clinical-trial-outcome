@@ -1,0 +1,35 @@
+[
+ [
+  "Response Rates",
+  "Disease Control",
+  "Remission/Cure",
+  "Survival/Time-to-Event",
+  "Mortality",
+  "Biomarkers/Lab Values",
+  "Vital Signs/Physical Measures",
+  "Imaging Outcomes",
+  "Microbiological/Virological",
+  "Disease Activity Scores",
+  "Symptoms/Pain",
+  "Mental Health Outcomes",
+  "Functional Status",
+  "Quality of Life/PRO",
+  "Pharmacokinetics",
+  "Dose-Finding",
+  "Immunogenicity",
+  "Adverse Events/Safety",
+  "Treatment Adherence",
+  "Hospitalization/Healthcare Use",
+  "Other Clinical Endpoints",
+  "Disease occurrence or new diagnosis",
+  "Unclear"
+ ],
+ [
+  "PRO",
+  "ClinRO",
+  "ObsRO",
+  "PerfO",
+  "Not applicable",
+  "Unclear"
+ ]
+]

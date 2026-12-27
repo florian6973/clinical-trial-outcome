@@ -1,0 +1,10 @@
+﻿Measure,Matches,N,Percent
+Old_category,143,150,95.3
+Reference_only_category,144,150,96.0
+Updated_category,147,150,98.0
+Old_strict,92,150,61.3
+Updated_strict,93,150,62.0
+Old_canonical,122,150,81.3
+Reference_only_canonical,121,150,80.7
+Updated_canonical,123,150,82.0
+Original_Qwen,112,150,74.7

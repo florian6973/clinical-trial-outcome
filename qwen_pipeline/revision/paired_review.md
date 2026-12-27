@@ -2,15 +2,11 @@
 
 The 100 historical grouping prompts assessed candidate coverage and reviewer agreement. The team calibrated its guide on 50 additional examples. Neither set contributes to the 150-case registry estimates. Three reviewers each rated 100 outcomes, with 50 shared by each pair. This yields 300 assignments on 150 distinct trials. Final clinical review of the 100 historical, 50 calibration and 150 audit examples was separate from scoring.
 
-The analysis uses original FP and PP ratings. JB ratings coincided with an earlier assisted draft and were excluded as a reference. Workbooks concealed archived predictions. Shared terminology and overlap between the two samples limit interpretation. The 21-category archive lacked the diagnosis option added to the review guide.
+The registry comparison uses all three reviewers before adjudication. All 100 JB ratings agreed with prior assisted suggestions. The tool had access to returned ratings. We cannot establish independence. The FP and PP sensitivity analysis includes 200 ratings. The workbooks concealed the registry predictions. The review guide added a diagnosis option.
 
-[Figure 2 data](registry_agreement.csv) show agreement with each reviewer separately. Within each set of 100, the archive matched 20 concept strings and 61 categories. Assessment type matched 22 FP and 25 PP ratings. Text comparison ignores case and extra whitespace. The intervals are descriptive 95% Wilson intervals. Neither exact wording nor shared category establishes clinical equivalence.
+[Table 1 and S2A data](registry_agreement.csv) include Wilson intervals per reviewer and bootstrap intervals for pooled estimates. Use Python with NumPy to run registry_agreement.py PRIVATE.csv in a working directory. The private wide file contains case, pair (reviewer first names separated by " / "), concept0/1, category0/1, assessment0/1, Archive_concept, Archive_category, Archive_assessment, Title_concept and Prefix_concept. The script resamples 50 outcomes within each of three pairs 10,000 times and keeps both ratings together.
 
-## Reproduce Figure 2
-
-Use the case export below and the local assignment key. The key is a JSON list with id, nct_id, outcome_normalized, outcome_category and outcome_coa_type. Keep these inputs private. Only aggregate results are distributed.
-
-    python qwen_pipeline/revision/registry_agreement.py local_data/paired/cases.csv local_data/private_key.json
+[Final development analysis](frozen/README.md) uses one adjudicated reference per outcome. Figure 2 documents the earlier model comparison.
 
 ## Prepare the paired export
 
@@ -24,7 +20,7 @@ The input uses the Pair review sheet (case ID in A, alternating reviewer concept
 
 Freeze the original ratings. Retain all 150 assigned records, excluding the 50 calibration examples. Report each reviewer pair separately. Document assistance and access to other ratings. Keep draft-assisted comparisons separate from independent human estimates. Treat Unclear and Not applicable as distinct recorded choices. Report verbatim concept agreement alongside case-folded, whitespace-normalized matches. Compute unweighted Cohen’s kappa only for closed fields. Wilson intervals describe case-level proportions within a pair and do not account for repeated trials or rater effects.
 
-## Decision procedure
+## Recommended decision procedure
 
 1. Use the original registry title and description, with condition and trial title as context. Keep model predictions concealed. For each field, retain the agreed value or record the disputed alternatives.
 2. Check whether different strings denote the same measure in this record. Record spelling, synonym, specificity, different construct or insufficient evidence. Preserve clinically material differences in timing, threshold, tissue, instrument or subscale. Never convert a synonym judgment into a pre-adjudication text match.
