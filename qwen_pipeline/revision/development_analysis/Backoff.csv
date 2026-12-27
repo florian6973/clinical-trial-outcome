@@ -1,0 +1,10 @@
+Dataset,Scope,Previously seen in COMETA train,n,Rank1,Qwen,Train then Qwen,Train then Qwen percent,Top8 or lookup
+cometa,all,either,4350,2417,2473,3287,75.6,3514
+cometa,all,yes,2244,1403,1396,2210,98.5,2227
+cometa,all,no,2106,1014,1077,1077,51.1,1287
+cometa,disorders,either,948,563,586,742,78.3,792
+cometa,disorders,yes,480,319,320,476,99.2,478
+cometa,disorders,no,468,244,266,266,56.8,314
+liu,all,either,441,318,294,292,66.2,376
+liu,all,yes,114,104,104,102,89.5,112
+liu,all,no,327,214,190,190,58.1,264

@@ -1,0 +1,26 @@
+Method,Task,Correct,Total,Percent,Low,High,MacroF1
+Archive,Concept,25,150,16.7,11.6,23.4,
+Archive,Category,88,150,58.7,50.7,66.2,0.552
+7B zero-shot,Concept,22,150,14.7,9.9,21.2,
+7B zero-shot,Category,50,150,33.3,26.3,41.2,0.355
+32B zero-shot,Concept,42,150,28.0,21.4,35.7,
+32B zero-shot,Category,99,150,66.0,58.1,73.1,0.62
+32B candidates + examples,Concept,48,150,32.0,25.1,39.8,
+32B candidates + examples,Category,97,150,64.7,56.7,71.9,0.567
+Refined workflow,Concept,92,150,61.3,53.3,68.8,
+BGE139,Concept,7,150,4.7,2.3,9.3,
+BGE139,Coverage,15,150,10.0,6.2,15.8,
+TFIDF139,Concept,6,150,4.0,1.8,8.5,
+TFIDF139,Coverage,11,150,7.3,4.1,12.7,
+Fusion,Concept,5,150,3.3,1.4,7.6,
+Fusion,Coverage,15,150,10.0,6.2,15.8,
+14B calibrated,Category,96,150,64.0,56.1,71.2,0.668
+14B category,Category,94,150,62.7,54.7,70.0,0.619
+32B calibrated,Category,102,150,68.0,60.2,74.9,0.718
+32B category,Category,97,150,64.7,56.7,71.9,0.672
+4B calibrated,Category,89,150,59.3,51.3,66.9,0.586
+4B category,Category,89,150,59.3,51.3,66.9,0.566
+Nine-way vote,Category,107,150,71.3,63.6,78.0,0.737
+32B candidates only,Concept,47,150,31.3,24.5,39.1,
+32B candidates only,Category,92,150,61.3,53.3,68.8,0.589
+14B full guide,Category,100,150,66.7,58.8,73.7,0.58

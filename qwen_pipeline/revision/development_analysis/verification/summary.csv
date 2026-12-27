@@ -1,0 +1,49 @@
+Task,Method,Correct or covered,N,Percent,Gained,Lost
+Category,Nine-way vote,107,150,71.3,0,0
+Category,Qwen32 verifier,109,150,72.7,9,7
+Name,Frozen,92,150,61.3,0,0
+Name,Qwen32 verifier,60,150,40.0,0,32
+Name,Verifier with two supporting predictions,81,150,54.0,0,11
+Category,Verify only without majority,109,150,72.7,4,2
+liu all,Prior,318,441,72.1,0,0
+liu all,Hybrid lexical,311,441,70.5,4,11
+liu all,Coverage@40,406,441,92.1,88,0
+liu all,Coverage sent or bypassed,345,441,78.2,27,0
+liu all,PubMedBERT rerank,316,441,71.7,5,7
+liu all,Qwen verified,296,441,67.1,4,26
+liu all,Change prior on reranker consensus,319,441,72.3,2,1
+liu unique,Prior,137,217,63.1,0,0
+liu unique,Hybrid lexical,132,217,60.8,4,9
+liu unique,Coverage@40,194,217,89.4,57,0
+liu unique,Coverage sent or bypassed,157,217,72.4,20,0
+liu unique,PubMedBERT rerank,136,217,62.7,5,6
+liu unique,Qwen verified,128,217,59.0,4,13
+liu unique,Change prior on reranker consensus,138,217,63.6,2,1
+cometa all,Prior,3287,4350,75.6,0,0
+cometa all,Hybrid lexical,3218,4350,74.0,106,175
+cometa all,Coverage@40,3650,4350,83.9,373,10
+cometa all,Coverage sent or bypassed,3508,4350,80.6,237,16
+cometa all,PubMedBERT rerank,3222,4350,74.1,110,175
+cometa all,Qwen verified,3324,4350,76.4,101,64
+cometa all,Change prior on reranker consensus,3329,4350,76.5,56,14
+cometa disorder,Prior,742,948,78.3,0,0
+cometa disorder,Hybrid lexical,724,948,76.4,26,44
+cometa disorder,Coverage@40,828,948,87.3,88,2
+cometa disorder,Coverage sent or bypassed,791,948,83.4,53,4
+cometa disorder,PubMedBERT rerank,728,948,76.8,28,42
+cometa disorder,Qwen verified,757,948,79.9,29,14
+cometa disorder,Change prior on reranker consensus,756,948,79.7,18,4
+cometa familiar,Prior,476,480,99.2,0,0
+cometa familiar,Hybrid lexical,476,480,99.2,0,0
+cometa familiar,Coverage@40,478,480,99.6,2,0
+cometa familiar,Coverage sent or bypassed,476,480,99.2,0,0
+cometa familiar,PubMedBERT rerank,476,480,99.2,0,0
+cometa familiar,Qwen verified,476,480,99.2,0,0
+cometa familiar,Change prior on reranker consensus,476,480,99.2,0,0
+cometa unfamiliar,Prior,266,468,56.8,0,0
+cometa unfamiliar,Hybrid lexical,248,468,53.0,26,44
+cometa unfamiliar,Coverage@40,350,468,74.8,86,2
+cometa unfamiliar,Coverage sent or bypassed,315,468,67.3,53,4
+cometa unfamiliar,PubMedBERT rerank,252,468,53.8,28,42
+cometa unfamiliar,Qwen verified,281,468,60.0,29,14
+cometa unfamiliar,Change prior on reranker consensus,280,468,59.8,18,4

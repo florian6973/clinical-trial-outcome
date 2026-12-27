@@ -1,0 +1,25 @@
+Source,Unit,Method,Match,n,Percent
+liu,all rows,TFIDF,318,441,72.1
+liu,all rows,Top 8 coverage,376,441,85.3
+liu,all rows,Qwen3-4B-Instruct-2507-4bit_codes.jsonl,294,441,66.7
+liu,all rows,Qwen2.5-14B-Instruct-4bit_trial.jsonl,288,441,65.3
+liu,distinct terms,TFIDF,137,217,63.1
+liu,distinct terms,Top 8 coverage,171,217,78.8
+liu,distinct terms,Qwen3-4B-Instruct-2507-4bit_codes.jsonl,130,217,59.9
+liu,distinct terms,Qwen2.5-14B-Instruct-4bit_trial.jsonl,123,217,56.7
+liu,integer IDs only,TFIDF,318,438,72.6
+liu,integer IDs only,Top 8 coverage,376,438,85.8
+liu,integer IDs only,Qwen3-4B-Instruct-2507-4bit_codes.jsonl,294,438,67.1
+liu,integer IDs only,Qwen2.5-14B-Instruct-4bit_trial.jsonl,288,438,65.8
+cometa,all rows,TFIDF,2417,4350,55.6
+cometa,all rows,Top 8 coverage,3013,4350,69.3
+cometa,all rows,Qwen3-4B-Instruct-2507-4bit_codes.jsonl,2473,4350,56.9
+cometa,distinct terms,TFIDF,1651,2918,56.6
+cometa,distinct terms,Top 8 coverage,2044,2918,70.0
+cometa,distinct terms,Qwen3-4B-Instruct-2507-4bit_codes.jsonl,1673,2918,57.3
+cometa,disorder all rows,TFIDF,563,948,59.4
+cometa,disorder all rows,Top 8 coverage,710,948,74.9
+cometa,disorder all rows,Qwen3-4B-Instruct-2507-4bit_codes.jsonl,586,948,61.8
+cometa,disorder distinct terms,TFIDF,391,632,61.9
+cometa,disorder distinct terms,Top 8 coverage,486,632,76.9
+cometa,disorder distinct terms,Qwen3-4B-Instruct-2507-4bit_codes.jsonl,404,632,63.9

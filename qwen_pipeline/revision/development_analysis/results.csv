@@ -1,0 +1,42 @@
+comparison,matches,n,percent,wilson_low,wilson_high
+Florent / Patrick concept,23,50,46.0,33.0,59.6
+Florent / Patrick category,43,50,86.0,73.8,93.0
+Florent / Patrick assessment,41,50,82.0,69.2,90.2
+James / Florent concept,13,50,26.0,15.9,39.6
+James / Florent category,40,50,80.0,67.0,88.8
+James / Florent assessment,46,50,92.0,81.2,96.8
+James / Patrick concept,23,50,46.0,33.0,59.6
+James / Patrick category,33,50,66.0,52.2,77.6
+James / Patrick assessment,43,50,86.0,73.8,93.0
+Title_concept,10,150,6.7,3.7,11.8
+Prefix_concept,14,150,9.3,5.6,15.1
+lexical,6,150,4.0,1.8,8.5
+embedding,7,150,4.7,2.3,9.3
+Archive_concept,25,150,16.7,11.6,23.4
+Qwen32_base_concept,42,150,28.0,21.4,35.7
+Qwen32_retrieval_concept,48,150,32.0,25.1,39.8
+raw,46,150,30.7,23.8,38.5
+frozen,92,150,61.3,53.3,68.8
+Archive category,88,150,58.7,50.7,66.2
+Archive assessment,24,150,16.0,11.0,22.7
+Qwen32_base category,99,150,66.0,58.1,73.1
+Qwen32_base assessment,106,150,70.7,62.9,77.4
+Qwen32_retrieval category,97,150,64.7,56.7,71.9
+Qwen32_retrieval assessment,99,150,66.0,58.1,73.1
+Before reference reconciliation,92,150,61.3,53.3,68.8
+Represented True,13,15,86.7,62.1,96.3
+AI full True,15,15,100.0,79.6,100.0
+Represented False,79,135,58.5,50.1,66.5
+AI full False,126,135,93.3,87.8,96.5
+AI full,141,150,94.0,89.0,96.8
+TFIDF139 top five,11,150,7.3,4.1,12.7
+TFIDF139 top five,11,15,73.3,48.0,89.1
+BGE139 top five,15,150,10.0,6.2,15.8
+BGE139 top five,15,15,100.0,79.6,100.0
+Florent archive concept,20,100,20.0,13.3,28.9
+Florent archive category,61,100,61.0,51.2,70.0
+Florent archive assessment,22,100,22.0,15.0,31.1
+Patrick archive concept,20,100,20.0,13.3,28.9
+Patrick archive category,61,100,61.0,51.2,70.0
+Patrick archive assessment,25,100,25.0,17.5,34.3
+Represented excluding AUC and Cmax,7,9,77.8,45.3,93.7
