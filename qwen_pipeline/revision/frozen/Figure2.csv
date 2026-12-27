@@ -1,0 +1,7 @@
+Task,Method,Matches,N,Percent,Lower95,Upper95
+Name,Registry workflow,25,150,16.7,11.6,23.4
+Name,Refined workflow,93,150,62.0,54.0,69.4
+Name,"Refined, standardized",123,150,82.0,75.1,87.3
+Category,Registry workflow,89,150,59.3,51.3,66.9
+Category,Qwen verifier,112,150,74.7,67.2,81.0
+Category,Verifier with coding rules,147,150,98.0,94.3,99.3
