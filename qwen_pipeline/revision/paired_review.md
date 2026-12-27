@@ -6,7 +6,7 @@ The registry comparison uses all three reviewers before adjudication. All 100 JB
 
 [Table 1 and S2A data](registry_agreement.csv) include Wilson intervals per reviewer and bootstrap intervals for pooled estimates. Use Python with NumPy to run registry_agreement.py PRIVATE.csv in a working directory. The private wide file contains case, pair (reviewer first names separated by " / "), concept0/1, category0/1, assessment0/1, Archive_concept, Archive_category, Archive_assessment, Title_concept and Prefix_concept. The script resamples 50 outcomes within each of three pairs 10,000 times and keeps both ratings together.
 
-[Final development analysis](frozen/README.md) uses one adjudicated reference per outcome. Figure 2 uses the final reference. See frozen/Figure2.csv for its six rows.
+[Final development analysis](frozen/README.md) uses one adjudicated reference per outcome. Figure 2 uses the final reference. See frozen/Figure2.csv for the three final rows and supporting comparisons.
 
 ## Prepare the paired export
 
