@@ -1,16 +1,18 @@
-# Clinical outcome measure characterization and trends
+# Normalization of ClinicalTrials.gov Outcome Measures to Enable Comparative Effectiveness Research
 
-This repository supports the manuscript **A Large-Scale Characterization and
-Trend Analysis of Clinical Outcome Measures in ClinicalTrials.gov
-(2000-2025)**.
+James B. Baker, Florent Pollet, Poonnakarn Panjasriprakarn and Chunhua Weng
 
-The pipeline uses task-specific Qwen2.5 LoRA models to normalize AACT outcome
-titles and condition names. It maps conditions to SNOMED CT concepts and study
-disease areas, and outcomes to approved groups and analysis categories.
+## Manuscript analysis
 
-## Start here
+Use the [final registry replay](final_replay/) for the study results. It includes 467,903 trial–title pairs, 22 outcome categories and a separate unresolved group. The [interactive dashboard](https://trial-trends.replit.app/?view=results) displays the disease and phase comparisons.
 
-- [`qwen_pipeline/`](qwen_pipeline/) contains the paper-aligned normalization
+Run `python3 final_replay/verify.py` to verify the final counts. The [frozen source revision](https://github.com/florian6973/clinical-trial-outcome/tree/b159ffbedb4a7d55103267c4b9d63ac697e74eb8) documents the sampling data and development work.
+
+## Archived source materials
+
+The following directories preserve source labels, annotations and historical configurations. Their outcome labels and category counts differ from the final analysis.
+
+- [`qwen_pipeline/`](qwen_pipeline/) contains the archived normalization
   pipeline and evaluation code.
 - [`publication_data/`](publication_data/) contains the public study data,
   annotations, and descriptive analyses.
@@ -20,7 +22,7 @@ disease areas, and outcomes to approved groups and analysis categories.
   [Clinical Trial Outcome Atlas](https://github.com/jamesbbaker/ClinicalTrialOutcomeTrends)
   repository.
 
-## Workflow
+## Archived workflow
 
 1. Structure each free-text outcome title into its main object and modifiers.
 2. Retrieve approved outcome groups or SNOMED CT concepts with NV-Embed-v2 and
